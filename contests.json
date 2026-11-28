@@ -1,11 +1,6 @@
 {
-  "generated_at": "2026-11-28T10:02:56.986115+00:00",
+  "generated_at": "2026-11-28T19:49:23.551102+00:00",
   "contests": [
-    {
-      "site": "AtCoder",
-      "name": "AtCoder Beginner Contest 486",
-      "start": "2026-11-28T12:00:00+00:00"
-    },
     {
       "site": "力扣",
       "name": "Weekly Contest 530",
@@ -37,6 +32,11 @@
       "start": "2026-12-05T12:00:00+00:00"
     },
     {
+      "site": "力扣",
+      "name": "Biweekly Contest 197",
+      "start": "2026-12-05T14:30:00+00:00"
+    },
+    {
       "site": "Codeforces",
       "name": "ICPC 2026 Online Challenge 2 powered by Huawei",
       "start": "2026-12-08T11:00:00+00:00"
@@ -60,6 +60,11 @@
       "site": "Codeforces",
       "name": "Educational Codeforces Round 197 (Rated for Div. 2)",
       "start": "2026-12-14T14:35:00+00:00"
+    },
+    {
+      "site": "AtCoder",
+      "name": "UNIQUE VISION Programming Contest 2026 (ChristmasAtCoder Beginner Contest 489)",
+      "start": "2026-12-20T12:00:00+00:00"
     },
     {
       "site": "牛客",
