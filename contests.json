@@ -1,16 +1,6 @@
 {
-  "generated_at": "2026-11-29T01:07:33.049144+00:00",
+  "generated_at": "2026-11-29T10:04:56.175169+00:00",
   "contests": [
-    {
-      "site": "力扣",
-      "name": "Weekly Contest 530",
-      "start": "2026-11-29T02:30:00+00:00"
-    },
-    {
-      "site": "AtCoder",
-      "name": "AtCoder Heuristic Contest 075",
-      "start": "2026-11-29T10:00:00+00:00"
-    },
     {
       "site": "牛客",
       "name": "牛客周赛 Round 172",
@@ -35,6 +25,11 @@
       "site": "力扣",
       "name": "Biweekly Contest 197",
       "start": "2026-12-05T14:30:00+00:00"
+    },
+    {
+      "site": "力扣",
+      "name": "Weekly Contest 531",
+      "start": "2026-12-06T02:30:00+00:00"
     },
     {
       "site": "Codeforces",
@@ -65,6 +60,11 @@
       "site": "AtCoder",
       "name": "UNIQUE VISION Programming Contest 2026 (ChristmasAtCoder Beginner Contest 489)",
       "start": "2026-12-20T12:00:00+00:00"
+    },
+    {
+      "site": "AtCoder",
+      "name": "AtCoder Grand Contest 081",
+      "start": "2026-12-27T12:00:00+00:00"
     },
     {
       "site": "牛客",
