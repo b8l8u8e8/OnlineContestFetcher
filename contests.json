@@ -1,11 +1,6 @@
 {
-  "generated_at": "2026-11-29T10:04:56.175169+00:00",
+  "generated_at": "2026-11-29T20:16:39.392397+00:00",
   "contests": [
-    {
-      "site": "牛客",
-      "name": "牛客周赛 Round 172",
-      "start": "2026-11-29T11:00:00+00:00"
-    },
     {
       "site": "Codeforces",
       "name": "Kotlin Heroes: Practice 15",
