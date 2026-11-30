@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T03:15:18.215910+00:00",
+  "generated_at": "2026-11-30T15:05:39.256578+00:00",
   "contests": [
     {
       "site": "Codeforces",
@@ -27,6 +27,11 @@
       "start": "2026-12-06T02:30:00+00:00"
     },
     {
+      "site": "牛客",
+      "name": "牛客周赛 Round 173",
+      "start": "2026-12-06T11:00:00+00:00"
+    },
+    {
       "site": "Codeforces",
       "name": "ICPC 2026 Online Challenge 2 powered by Huawei",
       "start": "2026-12-08T11:00:00+00:00"
@@ -35,6 +40,11 @@
       "site": "Codeforces",
       "name": "Kotlin Heroes: Episode 15",
       "start": "2026-12-08T14:35:00+00:00"
+    },
+    {
+      "site": "牛客",
+      "name": "牛客练习赛161",
+      "start": "2026-12-11T11:00:00+00:00"
     },
     {
       "site": "AtCoder",
@@ -50,6 +60,11 @@
       "site": "Codeforces",
       "name": "Educational Codeforces Round 197 (Rated for Div. 2)",
       "start": "2026-12-14T14:35:00+00:00"
+    },
+    {
+      "site": "牛客",
+      "name": "牛客小白月赛142",
+      "start": "2026-12-18T11:00:00+00:00"
     },
     {
       "site": "AtCoder",
