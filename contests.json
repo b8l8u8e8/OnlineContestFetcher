@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T15:05:39.256578+00:00",
+  "generated_at": "2026-12-01T06:36:31.336038+00:00",
   "contests": [
     {
       "site": "Codeforces",
@@ -20,6 +20,11 @@
       "site": "力扣",
       "name": "Biweekly Contest 197",
       "start": "2026-12-05T14:30:00+00:00"
+    },
+    {
+      "site": "Codeforces",
+      "name": "Codeforces Round 1139 (Div. 2)",
+      "start": "2026-12-05T14:35:00+00:00"
     },
     {
       "site": "力扣",
