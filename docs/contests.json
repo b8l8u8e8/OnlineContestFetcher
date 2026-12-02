@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T06:36:31.336038+00:00",
+  "generated_at": "2026-12-02T05:36:02.908344+00:00",
   "contests": [
     {
       "site": "Codeforces",
@@ -55,6 +55,11 @@
       "site": "AtCoder",
       "name": "AtCoder Beginner Contest 488",
       "start": "2026-12-12T12:00:00+00:00"
+    },
+    {
+      "site": "牛客",
+      "name": "牛客周赛 Round 174",
+      "start": "2026-12-13T11:00:00+00:00"
     },
     {
       "site": "AtCoder",
