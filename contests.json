@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T05:36:02.908344+00:00",
+  "generated_at": "2026-12-03T06:48:11.890859+00:00",
   "contests": [
     {
       "site": "Codeforces",
@@ -83,8 +83,8 @@
     },
     {
       "site": "AtCoder",
-      "name": "AtCoder Grand Contest 081",
-      "start": "2026-12-27T12:00:00+00:00"
+      "name": "AtCoder Goods Programming Contest (AtCoder Beginner Contest 490)",
+      "start": "2026-12-26T12:00:00+00:00"
     },
     {
       "site": "牛客",
