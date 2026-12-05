@@ -1,25 +1,10 @@
 {
-  "generated_at": "2026-12-05T10:26:43.623284+00:00",
+  "generated_at": "2026-12-05T20:12:50.458329+00:00",
   "contests": [
     {
       "site": "Codeforces",
       "name": "Kotlin Heroes: Practice 15",
       "start": "2026-12-01T14:30:00+00:00"
-    },
-    {
-      "site": "AtCoder",
-      "name": "AtCoder Beginner Contest 487",
-      "start": "2026-12-05T12:00:00+00:00"
-    },
-    {
-      "site": "力扣",
-      "name": "Biweekly Contest 197",
-      "start": "2026-12-05T14:30:00+00:00"
-    },
-    {
-      "site": "Codeforces",
-      "name": "Codeforces Round 1139 (Div. 2)",
-      "start": "2026-12-05T14:35:00+00:00"
     },
     {
       "site": "力扣",
@@ -45,6 +30,11 @@
       "site": "牛客",
       "name": "牛客练习赛161",
       "start": "2026-12-11T11:00:00+00:00"
+    },
+    {
+      "site": "Codeforces",
+      "name": "Codeforces Round (Div. 3)",
+      "start": "2026-12-11T14:35:00+00:00"
     },
     {
       "site": "AtCoder",
@@ -80,6 +70,11 @@
       "site": "AtCoder",
       "name": "AtCoder Goods Programming Contest (AtCoder Beginner Contest 490)",
       "start": "2026-12-26T12:00:00+00:00"
+    },
+    {
+      "site": "AtCoder",
+      "name": "AtCoder Grand Contest 081",
+      "start": "2026-12-27T12:00:00+00:00"
     },
     {
       "site": "牛客",
