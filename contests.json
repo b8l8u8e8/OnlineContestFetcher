@@ -1,15 +1,10 @@
 {
-  "generated_at": "2026-12-06T03:06:03.913927+00:00",
+  "generated_at": "2026-12-06T13:06:52.983993+00:00",
   "contests": [
     {
       "site": "Codeforces",
       "name": "Kotlin Heroes: Practice 15",
       "start": "2026-12-01T14:30:00+00:00"
-    },
-    {
-      "site": "牛客",
-      "name": "牛客周赛 Round 173",
-      "start": "2026-12-06T11:00:00+00:00"
     },
     {
       "site": "Codeforces",
@@ -40,6 +35,11 @@
       "site": "力扣",
       "name": "Weekly Contest 532",
       "start": "2026-12-13T02:30:00+00:00"
+    },
+    {
+      "site": "Codeforces",
+      "name": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+      "start": "2026-12-13T08:05:00+00:00"
     },
     {
       "site": "牛客",
