@@ -1,30 +1,10 @@
 {
-  "generated_at": "2026-12-13T01:55:09.922223+00:00",
+  "generated_at": "2026-12-13T15:47:21.546688+00:00",
   "contests": [
     {
       "site": "Codeforces",
       "name": "ICPC 2026 Online Challenge 2 powered by Huawei",
       "start": "2026-12-08T11:00:00+00:00"
-    },
-    {
-      "site": "力扣",
-      "name": "Weekly Contest 532",
-      "start": "2026-12-13T02:30:00+00:00"
-    },
-    {
-      "site": "Codeforces",
-      "name": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
-      "start": "2026-12-13T08:05:00+00:00"
-    },
-    {
-      "site": "牛客",
-      "name": "牛客周赛 Round 174",
-      "start": "2026-12-13T11:00:00+00:00"
-    },
-    {
-      "site": "AtCoder",
-      "name": "AtCoder Grand Contest 080",
-      "start": "2026-12-13T12:00:00+00:00"
     },
     {
       "site": "Codeforces",
@@ -33,7 +13,7 @@
     },
     {
       "site": "Codeforces",
-      "name": "Codeforces Round (Div. 2)",
+      "name": "Codeforces Round 1141 (Div. 2)",
       "start": "2026-12-15T14:35:00+00:00"
     },
     {
@@ -47,6 +27,11 @@
       "start": "2026-12-19T14:30:00+00:00"
     },
     {
+      "site": "力扣",
+      "name": "Weekly Contest 533",
+      "start": "2026-12-20T02:30:00+00:00"
+    },
+    {
       "site": "牛客",
       "name": "牛客周赛 Round 175",
       "start": "2026-12-20T11:00:00+00:00"
@@ -55,6 +40,11 @@
       "site": "AtCoder",
       "name": "UNIQUE VISION Programming Contest 2026 (ChristmasAtCoder Beginner Contest 489)",
       "start": "2026-12-20T12:00:00+00:00"
+    },
+    {
+      "site": "Codeforces",
+      "name": "Codeforces Round 1142 (Div. 3)",
+      "start": "2026-12-22T14:35:00+00:00"
     },
     {
       "site": "AtCoder",
@@ -70,6 +60,11 @@
       "site": "AtCoder",
       "name": "AtCoder Grand Contest 081",
       "start": "2026-12-27T12:00:00+00:00"
+    },
+    {
+      "site": "AtCoder",
+      "name": "AtCoder Beginner Contest 491",
+      "start": "2027-01-02T12:00:00+00:00"
     },
     {
       "site": "牛客",
