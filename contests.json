@@ -1,15 +1,10 @@
 {
-  "generated_at": "2026-12-19T11:46:00.306594+00:00",
+  "generated_at": "2026-12-19T16:50:39.911952+00:00",
   "contests": [
     {
       "site": "Codeforces",
       "name": "ICPC 2026 Online Challenge 2 powered by Huawei",
       "start": "2026-12-08T11:00:00+00:00"
-    },
-    {
-      "site": "力扣",
-      "name": "Biweekly Contest 198",
-      "start": "2026-12-19T14:30:00+00:00"
     },
     {
       "site": "力扣",
