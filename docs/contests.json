@@ -1,15 +1,10 @@
 {
-  "generated_at": "2026-12-20T00:38:24.056773+00:00",
+  "generated_at": "2026-12-20T07:49:31.545782+00:00",
   "contests": [
     {
       "site": "Codeforces",
       "name": "ICPC 2026 Online Challenge 2 powered by Huawei",
       "start": "2026-12-08T11:00:00+00:00"
-    },
-    {
-      "site": "力扣",
-      "name": "Weekly Contest 533",
-      "start": "2026-12-20T02:30:00+00:00"
     },
     {
       "site": "Codeforces",
@@ -55,6 +50,11 @@
       "site": "AtCoder",
       "name": "AtCoder Goods Programming Contest (AtCoder Beginner Contest 490)",
       "start": "2026-12-26T12:00:00+00:00"
+    },
+    {
+      "site": "力扣",
+      "name": "Weekly Contest 534",
+      "start": "2026-12-27T02:30:00+00:00"
     },
     {
       "site": "AtCoder",
