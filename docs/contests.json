@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:15:54.435682+00:00",
+  "generated_at": "2026-12-21T04:58:59.881158+00:00",
   "contests": [
     {
       "site": "Codeforces",
@@ -27,6 +27,11 @@
       "start": "2026-12-24T14:35:00+00:00"
     },
     {
+      "site": "牛客",
+      "name": "牛客挑战赛95",
+      "start": "2026-12-25T11:00:00+00:00"
+    },
+    {
       "site": "AtCoder",
       "name": "AtCoder Heuristic Contest 076",
       "start": "2026-12-26T06:00:00+00:00"
@@ -45,6 +50,11 @@
       "site": "力扣",
       "name": "Weekly Contest 534",
       "start": "2026-12-27T02:30:00+00:00"
+    },
+    {
+      "site": "牛客",
+      "name": "牛客周赛 Round 176",
+      "start": "2026-12-27T11:00:00+00:00"
     },
     {
       "site": "AtCoder",
