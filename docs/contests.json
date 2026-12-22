@@ -1,11 +1,6 @@
 {
-  "generated_at": "2026-12-22T06:17:23.431171+00:00",
+  "generated_at": "2026-12-22T15:42:34.885987+00:00",
   "contests": [
-    {
-      "site": "Codeforces",
-      "name": "ICPC 2026 Online Challenge 2 powered by Huawei",
-      "start": "2026-12-08T11:00:00+00:00"
-    },
     {
       "site": "Codeforces",
       "name": "Codeforces Round 1142 (Div. 1)",
@@ -60,6 +55,16 @@
       "site": "AtCoder",
       "name": "AtCoder Grand Contest 081",
       "start": "2026-12-27T12:00:00+00:00"
+    },
+    {
+      "site": "Codeforces",
+      "name": "Good Bye 2026",
+      "start": "2026-12-29T14:35:00+00:00"
+    },
+    {
+      "site": "牛客",
+      "name": "牛客2026跨年场",
+      "start": "2026-12-31T13:00:00+00:00"
     },
     {
       "site": "牛客",
