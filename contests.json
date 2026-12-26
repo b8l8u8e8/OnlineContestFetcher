@@ -1,11 +1,6 @@
 {
-  "generated_at": "2026-12-26T12:45:17.032069+00:00",
+  "generated_at": "2026-12-26T18:42:45.587107+00:00",
   "contests": [
-    {
-      "site": "Codeforces",
-      "name": "Codeforces Round 1144 (Div. 2)",
-      "start": "2026-12-26T14:35:00+00:00"
-    },
     {
       "site": "力扣",
       "name": "Weekly Contest 534",
@@ -40,6 +35,11 @@
       "site": "AtCoder",
       "name": "AtCoder Beginner Contest 491 (Promotion of Engineer Guild Fes)",
       "start": "2027-01-02T12:00:00+00:00"
+    },
+    {
+      "site": "力扣",
+      "name": "Biweekly Contest 199",
+      "start": "2027-01-02T14:30:00+00:00"
     },
     {
       "site": "牛客",
