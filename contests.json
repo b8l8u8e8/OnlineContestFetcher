@@ -1,16 +1,6 @@
 {
-  "generated_at": "2026-12-27T05:14:52.993919+00:00",
+  "generated_at": "2026-12-27T12:56:27.706696+00:00",
   "contests": [
-    {
-      "site": "牛客",
-      "name": "牛客周赛 Round 176",
-      "start": "2026-12-27T11:00:00+00:00"
-    },
-    {
-      "site": "AtCoder",
-      "name": "AtCoder Grand Contest 081",
-      "start": "2026-12-27T12:00:00+00:00"
-    },
     {
       "site": "Codeforces",
       "name": "Good Bye 2026",
@@ -60,6 +50,11 @@
       "site": "牛客",
       "name": "牛客小白月赛143",
       "start": "2027-01-08T11:00:00+00:00"
+    },
+    {
+      "site": "AtCoder",
+      "name": "AtCoder Heuristic Contest 077",
+      "start": "2027-01-09T06:00:00+00:00"
     },
     {
       "site": "AtCoder",
