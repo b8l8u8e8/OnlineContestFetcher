@@ -1,11 +1,6 @@
 {
-  "generated_at": "2026-12-26T23:29:20.578646+00:00",
+  "generated_at": "2026-12-27T05:14:52.993919+00:00",
   "contests": [
-    {
-      "site": "力扣",
-      "name": "Weekly Contest 534",
-      "start": "2026-12-27T02:30:00+00:00"
-    },
     {
       "site": "牛客",
       "name": "牛客周赛 Round 176",
@@ -40,6 +35,11 @@
       "site": "力扣",
       "name": "Biweekly Contest 199",
       "start": "2027-01-02T14:30:00+00:00"
+    },
+    {
+      "site": "力扣",
+      "name": "Weekly Contest 535",
+      "start": "2027-01-03T02:30:00+00:00"
     },
     {
       "site": "牛客",
