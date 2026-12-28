@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T05:45:18.908632+00:00",
+  "generated_at": "2026-12-28T16:03:51.672401+00:00",
   "contests": [
     {
       "site": "Codeforces",
@@ -60,6 +60,11 @@
       "site": "AtCoder",
       "name": "AtCoder Beginner Contest 492 (Promotion of Engineer Guild Fes)",
       "start": "2027-01-09T12:00:00+00:00"
+    },
+    {
+      "site": "牛客",
+      "name": "牛客周赛 Round 178",
+      "start": "2027-01-10T11:00:00+00:00"
     },
     {
       "site": "AtCoder",
