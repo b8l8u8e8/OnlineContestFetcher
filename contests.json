@@ -1,11 +1,6 @@
 {
-  "generated_at": "2026-12-29T09:19:22.291483+00:00",
+  "generated_at": "2026-12-29T17:49:13.876850+00:00",
   "contests": [
-    {
-      "site": "Codeforces",
-      "name": "Good Bye 2026",
-      "start": "2026-12-29T14:35:00+00:00"
-    },
     {
       "site": "牛客",
       "name": "牛客2026跨年场",
@@ -43,7 +38,7 @@
     },
     {
       "site": "Codeforces",
-      "name": "Codeforces Round (Div. 2)",
+      "name": "Codeforces Round 1145 (Div. 2)",
       "start": "2027-01-07T14:35:00+00:00"
     },
     {
@@ -75,6 +70,11 @@
       "site": "AtCoder",
       "name": "AAL Contest 002: Interactive 24",
       "start": "2027-01-11T04:00:00+00:00"
+    },
+    {
+      "site": "Codeforces",
+      "name": "Educational Codeforces Round 198 (Rated for Div. 2)",
+      "start": "2027-01-12T14:35:00+00:00"
     },
     {
       "site": "牛客",
