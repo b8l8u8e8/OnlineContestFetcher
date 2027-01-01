@@ -1,11 +1,6 @@
 {
-  "generated_at": "2027-01-01T02:33:33.572506+00:00",
+  "generated_at": "2027-01-01T12:26:21.872470+00:00",
   "contests": [
-    {
-      "site": "牛客",
-      "name": "牛客练习赛162",
-      "start": "2027-01-01T11:00:00+00:00"
-    },
     {
       "site": "AtCoder",
       "name": "AtCoder Beginner Contest 491 (Promotion of Engineer Guild Fes)",
